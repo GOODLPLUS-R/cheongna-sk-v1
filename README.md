@@ -5,7 +5,7 @@
 ## 구성
 
 - `index.html`: 페이지 전체 (HTML, CSS, JS 포함)
-- `assets/`: 첫 화면 사진, 층별 평면도(지하1·3·8·10층), 특화설계 이미지
+- `assets/`: 첫 화면 사진, 층별 평면도(지하2층~10층 전층), 특화설계 이미지
 - `.nojekyll`: GitHub Pages가 파일을 가공하지 않도록 하는 빈 파일
 
 ## GitHub Pages로 게시하기
